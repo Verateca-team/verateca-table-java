@@ -1,0 +1,9 @@
+The Verateca Table, General Edition 1.0
+Verateca
+https://doi.org/10.5281/zenodo.24544456
+
+Creative Commons Attribution 4.0 International applies to Verateca's original
+compilation. Third-party materials retain their own rights, licences and
+attributions. Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This package includes the English ingredient index from the dataset as a CSV.

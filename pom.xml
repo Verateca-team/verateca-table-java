@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.verateca-team</groupId>
+  <artifactId>verateca-table-index</artifactId>
+  <version>1.0.0</version>
+
+  <name>Verateca Table Ingredient Index</name>
+  <description>Search the English Verateca Table ingredient index offline by stable ID, tile number, or name. Includes 312 ingredients in the full edition and 111 in the compact edition.</description>
+  <url>https://verateca.com/ingredients/table</url>
+
+  <properties>
+    <maven.compiler.release>17</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+  <licenses>
+    <license>
+      <name>MIT (Java code) and CC BY 4.0 (original index data)</name>
+      <url>https://github.com/Verateca-team/verateca-table-java/blob/main/LICENSE.md</url>
+      <distribution>repo</distribution>
+      <comments>See LICENSE.md for code and LICENSE-DATA.txt for scope and data attribution.</comments>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <id>verateca-team</id>
+      <name>Verateca</name>
+      <url>https://verateca.com</url>
+      <organization>Verateca</organization>
+      <organizationUrl>https://verateca.com</organizationUrl>
+    </developer>
+  </developers>
+
+  <scm>
+    <connection>scm:git:https://github.com/Verateca-team/verateca-table-java.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/Verateca-team/verateca-table-java.git</developerConnection>
+    <url>https://github.com/Verateca-team/verateca-table-java</url>
+  </scm>
+
+  <build>
+    <resources>
+      <resource>
+        <directory>src/main/resources</directory>
+      </resource>
+      <resource>
+        <directory>${project.basedir}</directory>
+        <targetPath>META-INF</targetPath>
+        <includes>
+          <include>LICENSE.md</include>
+          <include>LICENSE-DATA.txt</include>
+        </includes>
+      </resource>
+    </resources>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.14.1</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>
