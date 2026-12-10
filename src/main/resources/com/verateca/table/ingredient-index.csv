@@ -1,0 +1,313 @@
+ingredient_id,table_number,name,group,in_short_edition
+calcium,1,Calcium,minerals,1
+magnesium,2,Magnesium,minerals,1
+potassium,3,Potassium,minerals,1
+phosphorus,4,Phosphorus,minerals,1
+boron,5,Boron,minerals,1
+iron,6,Iron,minerals,1
+zinc,7,Zinc,minerals,1
+copper,8,Copper,minerals,1
+manganese,9,Manganese,minerals,1
+chromium,10,Chromium,minerals,1
+selenium,11,Selenium,minerals,1
+iodine,12,Iodine,minerals,1
+molybdenum,13,Molybdenum,minerals,1
+vanadium,14,Vanadium,minerals,1
+silicon,15,Silicon,minerals,1
+vit_a,16,Vitamin A,vitamins,1
+vit_d,17,Vitamin D,vitamins,1
+vit_e,18,Vitamin E,vitamins,1
+vit_k,19,Vitamin K,vitamins,1
+vit_c,20,Vitamin C,vitamins,1
+vit_b1,21,Thiamine,vitamins,1
+vit_b2,22,Riboflavin,vitamins,1
+vit_b3,23,Niacin,vitamins,1
+vit_b5,24,Pantothenic acid,vitamins,1
+vit_b6,25,Vitamin B6,vitamins,1
+vit_b7,26,Biotin,vitamins,1
+vit_b9,27,Folate,vitamins,1
+vit_b12,28,Vitamin B12,vitamins,1
+choline,29,Choline,cofactors,1
+inositol,30,Inositol,cofactors,1
+paba,31,PABA,cofactors,0
+coq10,32,Coenzyme Q10,cofactors,1
+ala,33,Lipoic acid,cofactors,1
+betaine,34,Betaine,cofactors,1
+dha,35,DHA,lipids,1
+epa,36,EPA,lipids,1
+fish_oil,37,Fish oil,lipids,1
+lutein,38,Lutein,pigments,1
+zeaxanthin,39,Zeaxanthin,pigments,0
+lycopene,40,Lycopene,pigments,1
+quercetin,41,Quercetin,pigments,1
+rutin,42,Rutin,pigments,0
+citrus_bioflavonoids,43,Citrus flavonoids,pigments,1
+digestive_enzymes,44,Digestive enzymes,enzymes,1
+bromelain,45,Bromelain,enzymes,1
+papain,46,Papain,enzymes,0
+lactase,47,Lactase,enzymes,1
+probiotic,48,Probiotics,enzymes,1
+leucine,49,Leucine,amino,1
+isoleucine,50,Isoleucine,amino,1
+valine,51,Valine,amino,1
+lysine,52,Lysine,amino,1
+methionine,53,Methionine,amino,1
+arginine,54,Arginine,amino,1
+citrulline,55,Citrulline,amino,1
+glutamine,56,Glutamine,amino,1
+tyrosine,57,Tyrosine,amino,1
+taurine,58,Taurine,amino,1
+carnitine,59,Carnitine,amino,1
+theanine,60,Theanine,amino,1
+turmeric,61,Turmeric,botanicals,1
+ginger,62,Ginger,botanicals,1
+black_pepper,63,Black pepper,botanicals,1
+cinnamon,64,Cinnamon,botanicals,1
+capsicum,65,Cayenne,botanicals,1
+garlic,66,Garlic,botanicals,1
+green_tea,67,Green tea,botanicals,1
+grape,68,Grape,botanicals,1
+cranberry,69,Cranberry,botanicals,1
+bilberry,70,Bilberry,botanicals,1
+elderberry,71,Elderberry,botanicals,1
+flax,72,Flax,botanicals,1
+ashwagandha,74,Ashwagandha,botanicals,1
+rhodiola,75,Rhodiola,botanicals,1
+ginseng,76,Ginseng,botanicals,1
+eleutherococcus,77,Eleuthero,botanicals,1
+ginkgo,78,Ginkgo,botanicals,1
+astragalus,79,Astragalus,botanicals,1
+echinacea,80,Echinacea,botanicals,1
+licorice,81,Licorice,botanicals,1
+milk_thistle,82,Milk thistle,botanicals,1
+dandelion,83,Dandelion,botanicals,1
+nettle,84,Nettle,botanicals,1
+saw_palmetto,85,Saw palmetto,botanicals,1
+spirulina,86,Spirulina,botanicals,1
+chlorella,87,Chlorella,botanicals,1
+reishi,88,Reishi,botanicals,1
+caffeine,89,Caffeine,other,1
+creatine,90,Creatine,other,1
+glucosamine,91,Glucosamine,other,1
+msm,92,MSM,other,1
+nac,93,N-acetyl cysteine,other,1
+collagen,94,Collagen,other,1
+glutamic,95,Glutamic acid,amino,1
+inulin_fos,96,Inulin / FOS,other,1
+beta_carotene,97,Beta-carotene,pigments,1
+melatonin,98,Melatonin,other,1
+hyaluronic,99,Hyaluronic acid,other,1
+maca,100,Maca,botanicals,1
+lemon_balm,101,Lemon balm,botanicals,1
+guarana,102,Guarana,botanicals,1
+hawthorn,103,Hawthorn,botanicals,1
+artichoke,104,Artichoke,botanicals,1
+peppermint,105,Peppermint,botanicals,1
+rosemary,106,Rosemary,botanicals,1
+blackcurrant,107,Blackcurrant,botanicals,1
+passionflower,108,Passionflower,botanicals,1
+tryptophan,109,Tryptophan,amino,1
+kelp,110,Kelp,botanicals,1
+valerian,111,Valerian,botanicals,1
+propolis,112,Propolis,other,1
+chondroitin,113,Chondroitin,other,1
+coffee,114,Coffee,botanicals,1
+dong_quai,115,Dong quai,botanicals,1
+fennel,116,Fennel,botanicals,1
+chloride,117,Chloride,minerals,0
+electrolytes_sodium,118,Sodium,minerals,0
+silver,119,Colloidal silver,minerals,0
+lithium,120,Lithium,minerals,0
+strontium,121,Strontium,minerals,0
+citicoline,122,Citicoline,cofactors,0
+nad_precursors,123,"NAD+ precursors (NMN, NR)",cofactors,0
+lecithin,124,Lecithin,lipids,0
+mct,125,MCT oil,lipids,0
+gla,126,GLA,lipids,0
+ala_omega3,127,ALA (omega-3),lipids,0
+phytosterols,128,Phytosterols,lipids,0
+phosphatidylserine,129,Phosphatidylserine,lipids,0
+phosphatidylcholine,130,Phosphatidylcholine,lipids,0
+cla,131,CLA,lipids,0
+krill_oil,132,Krill oil,lipids,0
+astaxanthin,133,Astaxanthin,pigments,0
+hesperidin,134,Hesperidin,pigments,0
+soy_isoflavones,135,Soy isoflavones,pigments,0
+cocoa_flavanols,136,Cocoa flavanols,pigments,0
+fisetin,137,Fisetin,pigments,0
+sod,138,Superoxide dismutase,enzymes,0
+nattokinase,139,Nattokinase,enzymes,0
+serrapeptase,140,Serrapeptase,enzymes,0
+alpha_galactosidase,141,Alpha-galactosidase,enzymes,0
+beta_alanine,142,Beta-alanine,amino,0
+glycine,143,Glycine,amino,0
+phenylalanine,144,Phenylalanine,amino,0
+histidine,145,Histidine,amino,0
+threonine,146,Threonine,amino,0
+cysteine,147,Cysteine,amino,0
+alanine,148,Alanine,amino,0
+proline,149,Proline,amino,0
+ornithine,150,Ornithine,amino,0
+serine,151,Serine,amino,0
+carnosine,152,Carnosine,amino,0
+norvaline,153,Norvaline,amino,0
+d_aspartic,154,D-aspartic acid,amino,0
+oat,155,Oat,botanicals,0
+aloe,156,Aloe vera,botanicals,0
+chamomile,157,Chamomile,botanicals,0
+rose_hip,158,Rose hip,botanicals,0
+fenugreek,159,Fenugreek,botanicals,0
+horsetail,160,Horsetail,botanicals,0
+amla,161,Amla,botanicals,0
+burdock,162,Burdock,botanicals,0
+schisandra,163,Schisandra,botanicals,0
+holy_basil,164,Holy basil,botanicals,0
+centella,165,Gotu kola,botanicals,0
+boswellia,166,Boswellia,botanicals,0
+olive_leaf,167,Olive leaf,botanicals,0
+goldenseal,168,Goldenseal,botanicals,0
+tribulus,169,Tribulus,botanicals,0
+oregano,170,Oregano,botanicals,0
+marshmallow,171,Marshmallow root,botanicals,0
+vitex,172,Chasteberry,botanicals,0
+slippery_elm,173,Slippery elm,botanicals,0
+beet,174,Beet root,botanicals,0
+blueberry,175,Blueberry,botanicals,0
+red_clover,176,Red clover,botanicals,0
+black_cohosh,177,Black cohosh,botanicals,0
+bacopa,178,Bacopa,botanicals,0
+hops,179,Hops,botanicals,0
+pine,180,Pine bark,botanicals,0
+tart_cherry,181,Tart cherry,botanicals,0
+st_johns_wort,182,St. John's wort,botanicals,0
+wild_yam,183,Wild yam,botanicals,0
+willow_bark,184,Willow bark,botanicals,0
+gymnema,185,Gymnema,botanicals,0
+juniper,186,Juniper,botanicals,0
+american_ginseng,187,American ginseng,botanicals,0
+alfalfa,188,Alfalfa,botanicals,0
+clove,189,Clove,botanicals,0
+sarsaparilla,190,Sarsaparilla,botanicals,0
+tongkat_ali,191,Tongkat ali,botanicals,0
+evening_primrose,192,Evening primrose,botanicals,0
+damiana,193,Damiana,botanicals,0
+borage,194,Borage,botanicals,0
+black_walnut,195,Black walnut,botanicals,0
+fo_ti,196,Fo-ti,botanicals,0
+cats_claw,197,Cat's claw,botanicals,0
+pumpkin_seed,198,Pumpkin seed,botanicals,0
+sage,199,Sage,botanicals,0
+thyme,200,Thyme,botanicals,0
+bitter_melon,201,Bitter melon,botanicals,0
+moringa,202,Moringa,botanicals,0
+pau_darco,203,Pau d'arco,botanicals,0
+forskolin,204,Coleus (forskolin),botanicals,0
+mate,205,Yerba mate,botanicals,0
+yarrow,206,Yarrow,botanicals,0
+bamboo,207,Bamboo,botanicals,0
+devils_claw,208,Devil's claw,botanicals,0
+chicory,209,Chicory,botanicals,0
+lavender,210,Lavender,botanicals,0
+banaba,211,Banaba,botanicals,0
+feverfew,212,Feverfew,botanicals,0
+marigold,213,Calendula,botanicals,0
+hibiscus,214,Hibiscus,botanicals,0
+horse_chestnut,215,Horse chestnut,botanicals,0
+butchers_broom,216,Butcher's broom,botanicals,0
+prickly_pear,217,Prickly pear,botanicals,0
+white_kidney_bean,218,White kidney bean,botanicals,0
+saffron,219,Saffron,botanicals,0
+black_seed,220,Black seed,botanicals,0
+california_poppy,221,California poppy,botanicals,0
+neem,222,Neem,botanicals,0
+cola,223,Kola nut,botanicals,0
+birch,224,Birch,botanicals,0
+eucalyptus,225,Eucalyptus,botanicals,0
+linden,226,Linden,botanicals,0
+meadowsweet,227,Meadowsweet,botanicals,0
+raspberry_leaf,228,Raspberry leaf,botanicals,0
+witch_hazel,229,Witch hazel,botanicals,0
+griffonia,230,Griffonia,botanicals,0
+plantain,231,Plantain,botanicals,0
+orthosiphon,232,Java tea,botanicals,0
+fumitory,233,Fumitory,botanicals,0
+desmodium,234,Desmodium,botanicals,0
+oak,235,Oak,botanicals,0
+ash_tree,236,Ash,botanicals,0
+err731,237,Rhapontic rhubarb,botanicals,0
+andrographis,238,Andrographis,botanicals,0
+bergamot,239,Bergamot,botanicals,0
+pilosella,240,Mouse-ear hawkweed,botanicals,0
+pelargonium,241,Pelargonium,botanicals,0
+fernblock,242,Polypodium,botanicals,0
+pomegranate,243,Pomegranate,botanicals,0
+pygeum,244,Pygeum,botanicals,0
+sea_buckthorn_oil,245,Sea buckthorn,botanicals,0
+lithothamnion,246,Lithothamnion,botanicals,0
+cordyceps,247,Cordyceps,botanicals,0
+shiitake,248,Shiitake,botanicals,0
+maitake,249,Maitake,botanicals,0
+lions_mane,250,Lion's mane,botanicals,0
+turkey_tail,251,Turkey tail,botanicals,0
+chaga,252,Chaga,botanicals,0
+agaricus,253,Agaricus,botanicals,0
+bitter_orange,254,Bitter orange,botanicals,0
+cascara,255,Cascara sagrada,botanicals,0
+garcinia,256,Garcinia,botanicals,0
+kava,257,Kava,botanicals,0
+maqui,258,Maqui berry,botanicals,0
+mucuna,259,Mucuna,botanicals,0
+red_yeast_rice,260,Red yeast rice,botanicals,0
+senna,261,Senna,botanicals,0
+artemisinin,262,Sweet wormwood,botanicals,0
+yohimbe,263,Yohimbe,botanicals,0
+resveratrol,264,Resveratrol,other,0
+glutathione,265,Glutathione,other,0
+gaba,266,GABA,other,0
+chlorophyll,267,Chlorophyll,other,0
+apple_cider_vinegar,268,Apple cider vinegar,other,0
+dim,269,DIM,other,0
+dmae,270,DMAE,other,0
+agmatine,271,Agmatine,other,0
+policosanol,272,Policosanol,other,0
+berberine,273,Berberine,other,0
+theobromine,274,Theobromine,other,0
+raspberry_ketone,275,Raspberry ketone,other,0
+colostrum,276,Colostrum,other,0
+d_ribose,277,D-ribose,other,0
+shilajit,278,Shilajit,other,0
+d_mannose,279,D-mannose,other,0
+dmg,280,Dimethylglycine,other,0
+lactoferrin,281,Lactoferrin,other,0
+immunoglobulin,282,Immunoglobulins,other,0
+activated_charcoal,283,Activated charcoal,other,0
+hmb,284,HMB,other,0
+chitosan,285,Chitosan,other,0
+shark_cartilage,286,Shark cartilage,other,0
+pea,287,Palmitoylethanolamide,other,0
+monolaurin,288,Monolaurin,other,0
+asu,289,ASU (avocado-soybean unsaponifiables),other,0
+eggshell_membrane,290,Eggshell membrane,other,0
+keratin,291,Keratin,other,0
+phytoceramides,292,Phytoceramides,other,0
+protein,293,Protein,other,0
+s_equol,294,S-equol,other,0
+urolithin_a,295,Urolithin A,other,0
+pollen,296,Bee pollen,other,0
+royal_jelly,297,Royal jelly,other,0
+psyllium,298,Psyllium,other,0
+acacia_gum,299,Acacia gum,other,0
+beta_glucan,300,"Beta-glucan (oat, barley)",other,0
+yeast_beta_glucan,301,Beta-glucan (yeast),other,0
+gos,302,GOS,other,0
+guar_gum,303,Guar gum,other,0
+wheat_bran,304,Wheat bran,other,0
+wheat_dextrin,305,Wheat dextrin,other,0
+5htp,306,5-HTP,other,0
+cbd,307,CBD,other,0
+dhea,308,DHEA,other,0
+glucomannan,309,Glucomannan,other,0
+huperzine,310,Huperzine A,other,0
+pregnenolone,311,Pregnenolone,other,0
+same,312,SAMe,other,0
+vinpocetine,313,Vinpocetine,other,0
